@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ExpandChest")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f3ba0bfcf46bd25a0d2eb08f610ddf5a53c201d5")]
 [assembly: System.Reflection.AssemblyProductAttribute("ExpandChest")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ExpandChest")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,0 +1,49 @@
+[h1]Expandable Chest[/h1]
+A vanilla-friendly, upgradeable chest that grows with your storage needs — without cluttering your base with dozens of chests.
+
+[h2]Key Features[/h2]
+[list]
+[*][b]Expandable Capacity:[/b] Starts with 40 slots. Place any chests (wooden, gold, biome, or modded) into the [b]Upgrade Slot[/b] to add [b]+40 slots each[/b], up to 24 upgrades ([b]1,000 slots total[/b]).
+[*][b]Grouped Item Grid + Stack Strip:[/b] All stacks of the same item are combined into a single slot showing the total amount. Hover over a slot to open a scrollable strip of every individual stack (with prefixes).
+[*][b]Search, Auto-Sort & Rename:[/b] Filter items by name, toggle persistent auto-sorting (Type / Name / Count / ID / Off), and rename your chest (shown in the window title and on hover).
+[*][b]Vanilla QoL & Animations:[/b] Supports Shift+Click transfer, Loot All, Quick Stack, vanilla [i]Quick Stack to Nearby Chests[/i] (with flying items), smart cursor highlight, and a custom rope-untying animation when opened.
+[*][b]Crafting from Chests:[/b] Craft directly using items from the open chest. Nearby closed chests can also be used if you carry a configured enabler item (see Mod Config, or register via [code]Mod.Call("AddChestCraftingItem", itemType)[/code]).
+[*][b]Multiplayer & Protection:[/b] Server-authoritative multiplayer sync. Non-empty chests and blocks underneath them are protected from breaking, explosions, replacement, and actuators.
+[/list]
+
+[h2]Crafting Recipe[/h2]
+[list]
+[*][b]1 Chest + 10 Rope[/b] at a [b]Work Bench[/b]
+[/list]
+
+[h2]Controls[/h2]
+[list]
+[*][b]LMB (with item):[/b] Deposit into chest (click anywhere on the grid).
+[*][b]LMB (empty hand):[/b] Take the largest stack.
+[*][b]RMB (hold):[/b] Take items one by one (or deposit 1 when holding a different item).
+[*][b]Shift + LMB:[/b] Quick-transfer between inventory and chest.
+[*][b]Search box:[/b] LMB to type, Enter/Esc to exit, RMB to clear.
+[/list]
+
+[h2]Localization[/h2]
+English, Русский.
+
+[hr][/hr]
+
+[h1]Расширяемый сундук (RU)[/h1]
+Удобный сундук в стиле ванильной Terraria, который расширяется по мере прохождения — вместо десятков обычных сундуков на базе.
+
+[h2]Основные возможности[/h2]
+[list]
+[*][b]Расширение ёмкости:[/b] Базово 40 ячеек. Кладите любые сундуки (деревянные, золотые, из других модов) в [b]слот улучшения[/b] — каждый добавляет [b]+40 ячеек[/b] (до 24 улучшений, максимум [b]1000 ячеек[/b]).
+[*][b]Группировка и линейка стаков:[/b] Одинаковые предметы объединяются в один слот с общим количеством. При наведении открывается линейка со всеми отдельными стаками и префиксами.
+[*][b]Поиск, автосортировка и переименование:[/b] Поиск по названию, запоминаемый режим сортировки (по типу / имени / кол-ву / ID / выкл) и своё имя сундука (в заголовке и при наведении).
+[*][b]Удобство и анимация:[/b] Shift+ЛКМ, «Забрать всё», «Быстрая стопка», поддержка ванильной кнопки «Сложить по стопкам в ближайшие сундуки» с перелётом предметов, умный курсор и анимация развязывания верёвок.
+[*][b]Крафт из сундуков:[/b] Материалы открытого сундука участвуют в крафте. В конфиге можно указать предметы, разрешающие крафт и из закрытых сундуков поблизости (есть API [code]Mod.Call("AddChestCraftingItem", itemType)[/code]).
+[*][b]Мультиплеер и защита:[/b] Полная серверная синхронизация. Непустой сундук и блоки под ним защищены от разрушения, взрывов, замены и актуаторов.
+[/list]
+
+[h2]Крафт[/h2]
+[list]
+[*][b]1 Сундук + 10 Верёвок[/b] на [b]Верстаке[/b]
+[/list]

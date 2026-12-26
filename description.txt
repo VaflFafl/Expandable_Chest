@@ -1,1 +1,11 @@
-Chest with an upgrade slot: put chests into it to add +40 cells each. Stacks of the same item are grouped, with a popup strip showing every stack.
+Expandable Chest adds a single upgradeable storage chest that grows with your progression.
+
+- Upgrade Slot: insert any chests (wooden, gold, modded, etc.) to add +40 slots each, up to 24 upgrades (1,000 slots total).
+- Grouped Grid & Stack Strip: identical items are grouped into one slot showing the total count; hover to see and interact with every individual stack and prefix.
+- Search, Auto-Sort & Rename: filter by name, auto-sort by type/name/count/ID, and give your chest a custom name.
+- Vanilla-Friendly QoL: Shift+Click transfer, Quick Stack to Nearby Chests with flying item animation, and custom rope-untying animation.
+- Crafting Integration: craft directly from the open chest, or from nearby closed chests using configurable enabler items (plus Mod.Call support for other mods).
+- Full Multiplayer Support & Chest Protection.
+
+Recipe: 1 Chest + 10 Rope at a Work Bench.
+Languages: English, Russian.
