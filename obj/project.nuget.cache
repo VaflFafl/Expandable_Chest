@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "wPR4fnUvrK4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\vadim\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\ExpandChest\\ExpandChest.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\vadim\\.nuget\\packages\\tmodloader.codeassist\\0.1.5\\tmodloader.codeassist.0.1.5.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,12 @@
+C:\Users\vadim\Documents\My Games\Terraria\tModLoader\ModSources\ExpandChest\bin\Debug\net8.0\ExpandChest.deps.json
+C:\Users\vadim\Documents\My Games\Terraria\tModLoader\ModSources\ExpandChest\bin\Debug\net8.0\ExpandChest.dll
+C:\Users\vadim\Documents\My Games\Terraria\tModLoader\ModSources\ExpandChest\bin\Debug\net8.0\ExpandChest.pdb
+C:\Users\vadim\Documents\My Games\Terraria\tModLoader\ModSources\ExpandChest\obj\Debug\net8.0\ExpandChest.csproj.AssemblyReference.cache
+C:\Users\vadim\Documents\My Games\Terraria\tModLoader\ModSources\ExpandChest\obj\Debug\net8.0\ExpandChest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vadim\Documents\My Games\Terraria\tModLoader\ModSources\ExpandChest\obj\Debug\net8.0\ExpandChest.AssemblyInfoInputs.cache
+C:\Users\vadim\Documents\My Games\Terraria\tModLoader\ModSources\ExpandChest\obj\Debug\net8.0\ExpandChest.AssemblyInfo.cs
+C:\Users\vadim\Documents\My Games\Terraria\tModLoader\ModSources\ExpandChest\obj\Debug\net8.0\ExpandChest.csproj.CoreCompileInputs.cache
+C:\Users\vadim\Documents\My Games\Terraria\tModLoader\ModSources\ExpandChest\obj\Debug\net8.0\ExpandChest.dll
+C:\Users\vadim\Documents\My Games\Terraria\tModLoader\ModSources\ExpandChest\obj\Debug\net8.0\refint\ExpandChest.dll
+C:\Users\vadim\Documents\My Games\Terraria\tModLoader\ModSources\ExpandChest\obj\Debug\net8.0\ExpandChest.pdb
+C:\Users\vadim\Documents\My Games\Terraria\tModLoader\ModSources\ExpandChest\obj\Debug\net8.0\ref\ExpandChest.dll

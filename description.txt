@@ -1,0 +1,1 @@
+Chest with an upgrade slot: put chests into it to add +40 cells each. Stacks of the same item are grouped, with a popup strip showing every stack.

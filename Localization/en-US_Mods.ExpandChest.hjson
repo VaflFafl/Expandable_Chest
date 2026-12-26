@@ -1,0 +1,54 @@
+Items: {
+	UpgradeChestItem: {
+		DisplayName: Expandable Chest
+		Tooltip: Put chests into the upgrade slot to add 40 cells each
+	}
+}
+
+Tiles.UpgradeChestTile.MapEntry: Expandable Chest
+
+UI: {
+	DefaultTitle: Expandable Chest
+	ChestNamePlaceholder: Chest name
+	SearchPlaceholder: Search...
+	LootAll: Loot All
+	QuickStack: Quick Stack
+	Rename: Rename
+	SaveName: Save name
+	SortLabel: Sort: {0}
+	SortType: by type
+	SortName: by name
+	SortCount: by count
+	SortId: by ID
+	SortOff: off
+	SortHint: Click to change the sort mode (type / name / count / ID / off). Items you add later are sorted automatically
+	Capacity: Cells: {0}/{1}  Types: {2}
+	DropHint:
+		'''
+		Chest is empty: click here
+		with an item to put it in
+		'''
+	UpgradeHint: Upgrade slot: put chests of any kind here (+{0} cells each, {1} at most)
+	BlockedWarning: Free some cells first: the storage would not fit into the reduced capacity.
+}
+
+Configs: {
+	ExpandChestConfig: {
+		DisplayName: Expandable Chest
+
+		CraftFromOpenChest: {
+			Label: Craft from the open chest
+			Tooltip: Items of the chest whose window is open count as crafting materials.
+		}
+
+		CraftFromClosedChestItems: {
+			Label: Items that allow crafting from closed chests
+			Tooltip: If the player carries any of these items (inventory or accessories), nearby closed chests are used for crafting too. Add an item from another mod here.
+		}
+
+		NearbyRadiusTiles: {
+			Label: Search radius (tiles)
+			Tooltip: How far to look for closed chests.
+		}
+	}
+}

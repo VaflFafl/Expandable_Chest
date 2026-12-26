@@ -1,0 +1,4 @@
+displayName = Expandable Chest
+author = VaflFafl
+version = 1.0
+buildIgnore = *.csproj, *.user, .vs\, bin\, obj\
